@@ -5,6 +5,8 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigo-santos-06380b2a)
 [![npm](https://img.shields.io/badge/npm-@rssbr-CB3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/~rssbr)
+[![Email](https://img.shields.io/badge/Email-rodrigoss.br%40gmail.com-16a34a?style=flat-square&logo=gmail&logoColor=white)](mailto:rodrigoss.br@gmail.com)
+[![Location](https://img.shields.io/badge/Imb%C3%A9%2C%20RS-Brasil-2563eb?style=flat-square&logo=googlemaps&logoColor=white)](https://github.com/rodrigossbr)
 
 </div>
 
@@ -22,21 +24,21 @@ Minha abordagem de desenvolvimento é guiada pelo pragmatismo: **código limpo, 
 
 ### 🏗️ Projetos Open-Source em Destaque
 
-| Projeto | Descrição | Stack Principal |
-| :--- | :--- | :--- |
-| **[@rssbr/state-store](https://www.npmjs.com/package/@rssbr/state-store)** | Gerenciamento de estado leve, reativo e sem boilerplate para aplicações Angular modernas. | `Angular` `TypeScript` `RxJS` |
-| **[rss-doc-generator](https://github.com/rodrigossbr)** | Plataforma full-stack multiformato para gestão de templates e geração dinâmica de documentos (DOCX, ODT, PDF, PDF/A-2b, PDF/UA, XLSX, ODS, HTML, XML, CSV e TXT). | `Java 26` `Spring Boot 4` `Angular 22` `TypeScript` `MongoDB GridFS` `Gotenberg` |
-| **[rss-angular-components](https://github.com/rodrigossbr)** | Biblioteca de componentes reutilizáveis e padrões de UI focados em aplicações corporativas. | `Angular` `TypeScript` `SCSS` |
-| **[rss-angular-keycloak](https://github.com/rodrigossbr)** | Integração simplificada de autenticação e controle de acesso com Keycloak no ecossistema Angular. | `Angular` `Keycloak` `OAuth2 / OIDC` |
-| **[rss-arcade](https://github.com/rodrigossbr)** | Jogos arcade 2D retrô desenvolvidos na web explorando renderização, física e arquitetura limpa no frontend. | `Angular` `TypeScript` `HTML5 Canvas` |
+| Projeto | Descrição | Links | Stack Principal |
+| :--- | :--- | :--- | :--- |
+| **[rss-doc-generator](https://github.com/rodrigossbr/rss-doc-generator)** | Plataforma full-stack multiformato para gestão de templates e geração dinâmica de documentos (DOCX, ODT, PDF, PDF/A-2b, PDF/UA, XLSX, ODS, HTML, XML, CSV e TXT). | [Demo](https://rodrigossbr.github.io/rss-doc-generator/) • [Swagger](https://rss-doc-generator-api-906174670519.us-central1.run.app/swagger-ui.html) | `Java 26` `Spring Boot 4` `Angular 22` `MongoDB GridFS` `Gotenberg` |
+| **[rss-notification-engine](https://github.com/rodrigossbr/rss-notification-engine)** | Hub assíncrono multi-canal (E-mail, Push, WhatsApp e SMS) com filas RabbitMQ (retry/DLQ), provedores no MongoDB criptografados em AES-256-GCM, webhooks de retorno e painel web *(em desenvolvimento ativo)*. | [Demo](https://rodrigossbr.github.io/rss-notification-engine/) • [Swagger](https://rss-notification-engine-api-1000213971451.us-central1.run.app/swagger-ui.html) | `Java 26` `Spring Boot 4` `RabbitMQ` `MongoDB` `Flutter Web` |
+| **[@rssbr/state-store](https://github.com/rodrigossbr/rss-angular-components)** | Biblioteca leve, reativa e SSR-safe (Signals + RxJS) de gerenciamento de estado com persistência, TTL e sincronização entre abas para Angular moderno. | [npm](https://www.npmjs.com/package/@rssbr/state-store) • [Demo](https://rodrigossbr.github.io/rss-angular-components/state-store) | `Angular` `TypeScript` `Signals` `RxJS` |
+| **[rss-arcade](https://github.com/rodrigossbr/rss-arcade)** | Portfólio interativo de jogos arcade 2D retrô no navegador explorando renderização 60 FPS, física, Web Audio e arquitetura limpa no frontend. | [Jogar](https://rodrigossbr.github.io/rss-arcade/) | `Angular 22` `TypeScript` `HTML5 Canvas` `SCSS` |
+| **[rss-angular-keycloak](https://github.com/rodrigossbr/rss-angular-keycloak)** | Integração simplificada de autenticação e controle de acesso com Keycloak no ecossistema Angular. | [Repo](https://github.com/rodrigossbr/rss-angular-keycloak) | `Angular` `Keycloak` `OAuth2 / OIDC` |
 
 ---
 
 ### ⚙️ Stack & Especialidades
 
-- **Frontend & Arquitetura Web:** Angular (11+ anos de experiência, do AngularJS ao Angular 22), TypeScript (strict), RxJS, micro-frontends e bibliotecas npm.
-- **Backend & Integrações:** Java, Spring Boot, .NET / C#, Node.js, APIs RESTful, modernização de sistemas legados e mensageria com RabbitMQ.
-- **Dados, Containers & CI/CD:** PostgreSQL, SQL Server, Oracle, MongoDB, Docker, Keycloak (IAM), Linux (Ubuntu) e esteiras no Azure DevOps & GitHub Actions.
+- **Frontend & Arquitetura Web:** Angular (11+ anos de experiência, do AngularJS ao Angular 22), TypeScript (strict), Signals, RxJS, Flutter Web (Dart), micro-frontends e bibliotecas npm.
+- **Backend & Integrações:** Java 26, Spring Boot 4, .NET / C#, Node.js, Arquitetura Hexagonal, APIs RESTful, modernização de sistemas legados, webhooks e mensageria com RabbitMQ.
+- **Dados, Cloud & CI/CD:** PostgreSQL, SQL Server, Oracle, MongoDB (Atlas & GridFS), Docker, Google Cloud Run, Keycloak (IAM), Linux (Ubuntu) e esteiras no Azure DevOps & GitHub Actions.
 
 ---
 
